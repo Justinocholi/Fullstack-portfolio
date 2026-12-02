@@ -236,7 +236,7 @@ export default function CV() {
             background: #ffffff !important;
             color: #000000 !important;
           }
-          .no-print, header, footer, .nav-shell, #bg-3d {
+          .no-print, header, footer, .nav-shell, canvas {
             display: none !important;
           }
           .cv-page {

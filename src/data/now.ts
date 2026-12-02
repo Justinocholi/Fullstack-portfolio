@@ -1,17 +1,17 @@
 import type { NowData } from './types'
 
 export const now: NowData = {
-  updatedAt: 'November 2026',
-  status: 'Shipping software products & engineering modern frontend systems',
+  updatedAt: 'December 2026',
+  status: 'Leading engineering, scaling products & crafting sonic experiments',
   location: 'Abuja, Nigeria',
   currentFocus: [
-    'Leading frontend architecture at Delverse Technologies Limited.',
-    'Building and scaling ThriftLink (thriftlink.com.ng), connecting thrift vendors with discovery-driven buyers.',
-    'Designing token-based UI systems with modern React, TypeScript, and CSS architecture.'
+    'Directing frontend and product architecture as CTO & Lead Frontend Developer at Delverse Technologies Limited.',
+    'Growing and refining ThriftLink (thriftlink.com.ng), connecting verified thrift vendors with buyers.',
+    'Engineering interactive, motion-driven web experiences and creative audio tooling.'
   ],
   readingOrExploring: [
-    'Web performance optimization and Core Web Vitals budgets.',
-    'Accessible component patterns and keyboard-first design.',
-    'Full-stack TypeScript and resilient state machines.'
+    'Applied AI workflows and intuitive human-computer audio tools.',
+    'Cybersecurity principles, Row Level Security, and resilient web systems.',
+    'Spatial 3D interfaces, audio engineering, and vocal layering as Munchild.'
   ]
 }

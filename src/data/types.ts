@@ -5,6 +5,7 @@ export interface Project {
   description: string
   summary?: string
   image?: string
+  imageAlt?: string
   liveUrl?: string
   githubUrl?: string
   featured?: boolean
@@ -16,6 +17,7 @@ export interface Project {
   challenge?: string
   solution?: string
   architecture?: string
+  contribution?: string
   status?: string
 }
 
@@ -28,6 +30,7 @@ export interface ExperienceItem {
   description: string
   technologies: string[]
   current?: boolean
+  url?: string
 }
 
 export interface EducationItem {
@@ -39,20 +42,20 @@ export interface EducationItem {
   location?: string
 }
 
-export interface SkillCategory {
-  title: string
-  skills: string[]
-}
-
 export interface ProfileData {
   name: string
   role: string
+  positioning: string[]
+  statement: string
   tagline: string
   location: string
   availability: string
   bioShort: string
   whoIAm: string
   avatarUrl: string
+  heroPhotoUrl: string
+  leadershipPhotoUrl: string
+  altPhotoUrl: string
   skills: {
     frontend: string[]
     backend: string[]
@@ -96,6 +99,8 @@ export interface AudioTrack {
   artist: string
   url: string
   duration: number
+  cover?: string
+  note?: string
 }
 
 export interface YouTubeVideo {
@@ -121,9 +126,46 @@ export interface SocialPost {
   url: string
 }
 
-export interface MediaData {
-  youtubeVideos: YouTubeVideo[]
-  youtubePlaylists: YouTubePlaylist[]
-  audioTracks: AudioTrack[]
-  socialPosts: SocialPost[]
+export interface StorySceneSpec {
+  id: string
+  index: string
+  shortLabel: string
+  title: string
+  visualStory: string
+  websiteCopy: string
+  scrollRangeLabel: string
+}
+
+export interface DimensionItem {
+  id: string
+  index: string
+  title: string
+  subtitle: string
+  narrative: string
+  signal: string
+  anchors: string[]
+}
+
+export interface LeadershipStage {
+  phase: string
+  title: string
+  detail: string
+}
+
+export interface TechDomain {
+  id: string
+  index: string
+  label: string
+  summary: string
+  stack: string[]
+  practiceNote: string
+}
+
+export interface FutureVector {
+  id: string
+  index: string
+  area: string
+  question: string
+  direction: string
+  grounding: string
 }

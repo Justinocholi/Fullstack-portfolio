@@ -175,6 +175,11 @@ export default function CaseStudy() {
                 <h2 style={{ fontSize: 'var(--text-2xl)', color: 'var(--text-primary)', marginBottom: 'var(--space-4)' }}>
                   Architecture &amp; Engineering Solution
                 </h2>
+                {project.contribution && (
+                  <p style={{ color: 'var(--text-primary)', fontSize: 'var(--text-base)', lineHeight: 1.7, marginBottom: 'var(--space-4)' }}>
+                    <strong>Role &amp; Contribution:</strong> {project.contribution}
+                  </p>
+                )}
                 <p style={{ color: 'var(--text-secondary)', fontSize: 'var(--text-base)', lineHeight: 1.75, marginBottom: 'var(--space-4)' }}>
                   {project.solution}
                 </p>
@@ -183,7 +188,7 @@ export default function CaseStudy() {
                     style={{
                       background: 'var(--bg-subtle)',
                       border: '1px solid var(--border-default)',
-                      borderLeft: '4px solid var(--accent)',
+                      borderLeft: '4px solid var(--accent-steel)',
                       borderRadius: 'var(--radius-sm)',
                       padding: 'var(--space-4) var(--space-6)',
                       color: 'var(--text-secondary)',

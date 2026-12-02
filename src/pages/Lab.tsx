@@ -8,6 +8,7 @@ import YouTubeEmbed from '../components/YouTubeEmbed'
 import { mediaContent, gallery } from '../data/media'
 import { fadeUp, staggerContainer } from '../lib/motion'
 import { SEO } from '../components/SEO'
+import '../styles/multimedia.css'
 
 export default function Lab() {
   return (

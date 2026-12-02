@@ -2,85 +2,91 @@ export const mediaContent = {
   youtubeVideos: [
     {
       title: "I'll Be Fine - Official Snippet",
-      videoId: "5wJcUS1WUCY",
-      description: "Official snippet from the upcoming track. Emotion meets sound."
+      videoId: '5wJcUS1WUCY',
+      description: 'Official snippet from the upcoming track. Emotion meets sound.'
     },
     {
       title: "Don't Know How I Got Here",
-      videoId: "mLDWucJDIf8",
-      description: "A reflective piece blending Afrobeats with alternative sound."
+      videoId: 'mLDWucJDIf8',
+      description: 'A reflective piece blending Afrobeats with alternative sound.'
     },
     {
-      title: "Fell in Love Again",
-      videoId: "CRHQovCXL0Q",
-      description: "Genre-blending track exploring love and vulnerability."
+      title: 'Fell in Love Again',
+      videoId: 'CRHQovCXL0Q',
+      description: 'Genre-blending track exploring love and vulnerability.'
     },
     {
-      title: "Working on Something Special",
-      videoId: "GmIvG8igTgw",
-      description: "Behind the scenes look at new music and creative projects."
+      title: 'Working on Something Special',
+      videoId: 'GmIvG8igTgw',
+      description: 'Behind the scenes look at new music and creative projects.'
     },
     {
-      title: "Content Highlight",
-      videoId: "zrghgUfe3Z4",
-      description: "Featured content from the channel."
+      title: 'Studio Highlight I',
+      videoId: 'zrghgUfe3Z4',
+      description: 'Featured session from the Munchild channel.'
     },
     {
-      title: "Content Highlight",
-      videoId: "vqTBeaTpsf0",
-      description: "Featured content from the channel."
+      title: 'Studio Highlight II',
+      videoId: 'vqTBeaTpsf0',
+      description: 'Featured session from the Munchild channel.'
     },
     {
-      title: "Content Highlight",
-      videoId: "uu6ZmviGT0I",
-      description: "Featured content from the channel."
+      title: 'Studio Highlight III',
+      videoId: 'uu6ZmviGT0I',
+      description: 'Featured session from the Munchild channel.'
     },
     {
-      title: "Content Highlight",
-      videoId: "JV31CITw4Mk",
-      description: "Featured content from the channel."
+      title: 'Studio Highlight IV',
+      videoId: 'JV31CITw4Mk',
+      description: 'Featured session from the Munchild channel.'
     }
   ],
 
   youtubePlaylists: [
     {
-      title: "Music Collection",
-      playlistId: "PLwf9ueEqXVRxgwdsCYCUBimXFI-8cmTmC",
-      videoId: "5wJcUS1WUCY",
-      description: "Full collection of original tracks and snippets."
+      title: 'Music Collection',
+      playlistId: 'PLwf9ueEqXVRxgwdsCYCUBimXFI-8cmTmC',
+      videoId: '5wJcUS1WUCY',
+      description: 'Full collection of original tracks and snippets.'
     },
     {
-      title: "Creative Sessions",
-      playlistId: "PLwf9ueEqXVRwYB0SuogG9Xu1iKDD_0DSf",
-      videoId: "GmIvG8igTgw",
-      description: "Studio sessions and creative process breakdowns."
+      title: 'Creative Sessions',
+      playlistId: 'PLwf9ueEqXVRwYB0SuogG9Xu1iKDD_0DSf',
+      videoId: 'GmIvG8igTgw',
+      description: 'Studio sessions and creative process breakdowns.'
     },
     {
-      title: "Live & Acoustic",
-      playlistId: "PLwf9ueEqXVRwMPVStdAxh_cv91Hz3ZSMa",
-      videoId: "G3rr56b9dlE",
-      description: "Live performances and acoustic versions."
+      title: 'Live & Acoustic',
+      playlistId: 'PLwf9ueEqXVRwMPVStdAxh_cv91Hz3ZSMa',
+      videoId: 'G3rr56b9dlE',
+      description: 'Live performances and acoustic versions.'
     }
   ],
 
   audioTracks: [
     {
-      title: "Love",
-      artist: "Joshua Ocholi",
-      url: "/love.mp3",
-      duration: 240
+      title: 'Love',
+      artist: 'Munchild (badboi Abaga)',
+      url: '/love.mp3',
+      duration: 240,
+      cover: '/do-you.webp',
+      note: 'Melodic vocal layering & warm ambient textures'
     },
     {
       title: "Don't Know How I Got Here",
-      artist: "Joshua Ocholi",
+      artist: 'Munchild (badboi Abaga)',
       url: "/Don't Know How I Got Here.mp3",
-      duration: 200
+      duration: 200,
+      cover: '/ill-be-fine.webp',
+      note: 'Afrobeats & alternative fusion built in FL Studio / BandLab'
     },
     {
-      title: "Fell in Love Again",
-      artist: "Joshua Ocholi",
-      url: "/Fell in Love Again (1).mp3",
-      duration: 210
+      title: 'Fell in Love Again',
+      artist: 'Munchild (badboi Abaga)',
+      url: '/Fell in Love Again (1).mp3',
+      duration: 210,
+      cover: '/do-you.webp',
+      note: 'Harmonic vocal stacks & minimalist rhythmic drive'
     }
   ],
 
@@ -97,8 +103,9 @@ export const mediaContent = {
     {
       platform: 'linkedin' as const,
       postId: 'delverse',
-      caption: 'Excited to share Delverse Technologies — building cutting-edge digital solutions and creative web experiences for clients worldwide.',
-      image: 'https://images.unsplash.com/photo-1497215842964-222b430dc094?w=400&q=80',
+      caption:
+        'Building at Delverse Technologies — architecting software solutions and modern digital products for real-world businesses.',
+      image: '/work/delverse-tech.webp',
       likes: 847,
       comments: 45,
       url: 'https://www.linkedin.com/in/joshua-ocholi2k7/'
@@ -106,7 +113,7 @@ export const mediaContent = {
     {
       platform: 'twitter' as const,
       postId: 'munchildabaga',
-      caption: 'Building, creating, shipping. Full-stack development meets artistry. Follow the journey.',
+      caption: 'Building, creating, shipping. Full-stack engineering meets artistry. Follow the journey.',
       image: '/top.webp',
       likes: 623,
       comments: 32,
@@ -119,20 +126,19 @@ export const gallery = [
   {
     id: 'g-1',
     title: "I'll Be Fine",
-    desc: 'A cover concept reflecting resilience.',
+    desc: 'Munchild aka Badboi Abaga — visual cover concept reflecting resilience.',
     img: '/ill-be-fine.webp'
   },
   {
     id: 'g-2',
     title: 'Do You',
-    desc: 'Playful aesthetic with vibrant tones.',
+    desc: 'Atmospheric cover study for Munchild aka Badboi Abaga.',
     img: '/do-you.webp'
   },
   {
     id: 'g-3',
     title: 'Farmbarn',
-    desc: 'Moments from the Farmbarn build.',
+    desc: 'Visual moments from the Farmbarn build.',
     img: '/cows.webp'
   }
 ]
-

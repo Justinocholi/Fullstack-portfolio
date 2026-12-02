@@ -2,20 +2,32 @@ import type { ProfileData } from './types'
 
 export const profile: ProfileData = {
   name: 'Joshua Ocholi',
-  role: 'Lead Frontend Engineer | Product Builder',
-  tagline: 'Engineering robust, accessible, and high-performance web products.',
+  role: 'Founder | CTO | Lead Frontend Engineer | Software Developer | Creative Technologist',
+  positioning: [
+    'Founder',
+    'CTO',
+    'Lead Frontend Engineer',
+    'Software Developer',
+    'Creative Technologist'
+  ],
+  statement:
+    'I build technology, lead ideas, create experiences and explore the intersection of engineering and creativity.',
+  tagline: 'Technology. Leadership. Creativity. Building What’s Next.',
   location: 'Abuja, Nigeria',
-  availability: 'Available for select engineering leadership and product consulting roles',
+  availability: 'Open to engineering leadership, product architecture & creative tech',
   bioShort:
-    'Lead Frontend Engineer with a background in Cybersecurity Science. I architect scalable frontend systems, design resilient user interfaces, and build software products with performance, accessibility, and clean design at their core.',
+    'Founder, CTO, and Lead Frontend Engineer educated in Cybersecurity Science. I build real-world products, lead technical delivery, create music, and explore emerging systems at the intersection of engineering and creativity.',
   whoIAm:
-    'Educated in Cybersecurity Science and seasoned in modern full-stack web engineering. Currently leading frontend development at Delverse Technologies Limited and building ThriftLink. I care deeply about performance budgets, semantic accessibility, thoughtful interaction design, and robust codebases.',
+    'Educated in Cybersecurity Science at the Federal University of Technology, Minna, and seasoned in full-stack product engineering. Serving as CTO and Lead Frontend Developer at Delverse Technologies Limited while founding and scaling ThriftLink, I combine product architecture, team leadership, and creative sound production under my artistic identity Munchild (badboi Abaga).',
   avatarUrl: 'https://avatars.githubusercontent.com/u/74488931?v=4',
+  heroPhotoUrl: '/top.webp',
+  leadershipPhotoUrl: '/joshua-cto.jpg',
+  altPhotoUrl: '/bottom.webp',
   skills: {
-    frontend: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Vue.js'],
-    backend: ['Node.js', 'Express'],
-    database: ['PostgreSQL'],
-    other: ['Python for data pipelines']
+    frontend: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Vue.js'],
+    backend: ['Node.js', 'Express', 'REST & API Integration'],
+    database: ['PostgreSQL', 'Supabase'],
+    other: ['Python', 'Web Audio API', 'Cybersecurity Science']
   },
   education: {
     id: 'edu-futminna',

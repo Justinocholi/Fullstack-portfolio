@@ -4,11 +4,12 @@ export const experience: ExperienceItem[] = [
   {
     id: 'delverse-technologies',
     company: 'Delverse Technologies Limited',
-    role: 'Lead Frontend Developer',
+    role: 'CTO & Lead Frontend Developer',
     period: 'September 2025 – Present',
     location: 'Abuja, Nigeria',
+    url: 'https://www.delversetech.com/',
     description:
-      'Leading frontend engineering initiatives across client and internal products. Establishing architecture patterns with React, Next.js, and TypeScript, improving build performance, and ensuring responsive, accessible user interfaces.',
+      'Directing technical architecture and leading frontend engineering across client and internal software products. Establishing scalable patterns with React, Next.js, and TypeScript while coordinating engineering execution and delivery quality.',
     technologies: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Vite'],
     current: true
   },
@@ -18,9 +19,10 @@ export const experience: ExperienceItem[] = [
     role: 'Founder & Lead Engineer',
     period: '2025 – Present',
     location: 'Abuja, Nigeria',
+    url: 'https://www.thriftlink.com.ng',
     description:
-      'Designing and developing a platform connecting thrift vendors with discovery-driven buyers. Overseeing end-to-end product architecture, responsive UI components, and vendor interaction flows.',
-    technologies: ['React', 'TypeScript', 'Node.js', 'PostgreSQL'],
+      'Founded and engineered a discovery platform connecting verified thrift vendors with buyers across Nigeria. Owning end-to-end product direction, system design, vendor verification flows, and mobile-first interface architecture.',
+    technologies: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Socket.IO'],
     current: true
   }
 ]

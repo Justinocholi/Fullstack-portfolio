@@ -13,24 +13,22 @@ interface SEOProps {
 export function SEO({
   title,
   description = profile.bioShort,
-  image = '/work/thriftlink.webp',
+  image = '/top.webp',
   pathname = '/',
   type = 'website',
   schema
 }: SEOProps) {
   const fullTitle = title
     ? `${title} — ${profile.name}`
-    : `${profile.name} — ${profile.role}`
+    : `${profile.name} — Founder, CTO & Creative Technologist`
 
-  const siteUrl = 'https://joshuaocholi.dev'
+  const siteUrl = 'https://joshua-ocholi.vercel.app'
   const canonicalUrl = `${siteUrl}${pathname}`
   const imageUrl = image.startsWith('http') ? image : `${siteUrl}${image}`
 
   useEffect(() => {
-    // Document Title
     document.title = fullTitle
 
-    // Helper to set or create meta tag
     const setMeta = (nameAttr: string, nameVal: string, content: string) => {
       let el = document.querySelector(`meta[${nameAttr}="${nameVal}"]`)
       if (!el) {
@@ -42,21 +40,16 @@ export function SEO({
     }
 
     setMeta('name', 'description', description)
-
-    // Open Graph
     setMeta('property', 'og:title', fullTitle)
     setMeta('property', 'og:description', description)
     setMeta('property', 'og:type', type)
     setMeta('property', 'og:url', canonicalUrl)
     setMeta('property', 'og:image', imageUrl)
-
-    // Twitter Card
     setMeta('name', 'twitter:card', 'summary_large_image')
     setMeta('name', 'twitter:title', fullTitle)
     setMeta('name', 'twitter:description', description)
     setMeta('name', 'twitter:image', imageUrl)
 
-    // Canonical link
     let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null
     if (!canonical) {
       canonical = document.createElement('link')
@@ -65,12 +58,11 @@ export function SEO({
     }
     canonical.setAttribute('href', canonicalUrl)
 
-    // JSON-LD Structured Data
     const defaultPersonSchema = {
       '@context': 'https://schema.org',
       '@type': 'Person',
       name: profile.name,
-      jobTitle: 'Lead Frontend Engineer',
+      jobTitle: 'Founder, CTO & Lead Frontend Engineer',
       worksFor: {
         '@type': 'Organization',
         name: 'Delverse Technologies Limited'
@@ -84,6 +76,7 @@ export function SEO({
         profile.contact.github,
         profile.contact.linkedin,
         profile.contact.twitter,
+        profile.contact.instagram,
         profile.contact.youtube
       ].filter(Boolean),
       knowsAbout: [

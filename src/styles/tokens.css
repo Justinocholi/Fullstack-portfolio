@@ -1,121 +1,108 @@
 /* ==========================================================================
-   DESIGN TOKENS — JOSHUA OCHOLI ENGINEERING PORTFOLIO
+   DESIGN TOKENS — JOSHUA OCHOLI IMMERSIVE PORTFOLIO
+   Deep Architectural Obsidian, Brushed Titanium & Studio Amber
    ========================================================================== */
 
 :root {
-  /* Color Palette — Dark (Default) */
-  --bg-canvas: #0a0c10;
-  --bg-surface: #11141a;
-  --bg-subtle: #181c24;
-  --bg-card: #13171f;
-  --bg-card-hover: #171c26;
+  /* Core Surfaces */
+  --bg-void: #060709;
+  --bg-canvas: #08090c;
+  --bg-surface: #0d0f14;
+  --bg-elevated: #13161e;
+  --bg-subtle: #181c26;
+  --bg-card: rgba(15, 18, 25, 0.72);
+  --bg-glass: rgba(13, 16, 22, 0.62);
 
-  --border-dim: #1e2430;
-  --border-default: #28303f;
-  --border-hover: #374257;
+  /* Architectural Hairlines & Borders */
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --border-dim: rgba(255, 255, 255, 0.1);
+  --border-default: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.24);
 
-  --text-primary: #f2f4f7;
-  --text-secondary: #98a2b3;
-  --text-muted: #667085;
-  --text-inverse: #0a0c10;
+  /* Typography & Ink Hierarchy */
+  --text-primary: #f4f5f7;
+  --text-secondary: #a1a8b5;
+  --text-muted: #6c7484;
+  --text-inverse: #060709;
 
-  /* Engineering Accent (Restrained Emerald / Slate) */
-  --accent: #10b981;
-  --accent-hover: #059669;
-  --accent-subtle: rgba(16, 185, 129, 0.12);
-  --accent-border: rgba(16, 185, 129, 0.28);
-  --accent-glow: rgba(16, 185, 129, 0.15);
+  /* Brand & Dimensional Accents (No purple gradients) */
+  --accent: #e2e8f0;              /* Brushed platinum / primary high-contrast */
+  --accent-steel: #7dd3fc;        /* Restrained architectural ice-steel */
+  --accent-steel-dim: rgba(125, 211, 252, 0.14);
+  --accent-live: #34d399;         /* Live production telemetry */
+  --accent-live-dim: rgba(52, 211, 153, 0.14);
 
-  --accent-blue: #3b82f6;
-  --accent-blue-subtle: rgba(59, 130, 246, 0.12);
+  /* Scene 06 Studio Atmosphere (Munchild / badboi Abaga) */
+  --studio-amber: #f59e0b;
+  --studio-copper: #d97706;
+  --studio-glow: rgba(245, 158, 11, 0.18);
+  --studio-border: rgba(245, 158, 11, 0.28);
 
-  /* Typography Scale */
+  /* Typography Families */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
-  --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.8125rem);
-  --text-sm: clamp(0.875rem, 0.825rem + 0.25vw, 0.9375rem);
-  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.0625rem);
-  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);
-  --text-xl: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
-  --text-2xl: clamp(1.5rem, 1.35rem + 0.75vw, 2rem);
-  --text-3xl: clamp(1.875rem, 1.65rem + 1.1vw, 2.75rem);
-  --text-4xl: clamp(2.25rem, 1.95rem + 1.5vw, 3.5rem);
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.84rem + 0.18vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.04rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.12rem + 0.55vw, 1.5rem);
+  --text-2xl: clamp(1.6rem, 1.35rem + 1vw, 2.25rem);
+  --text-3xl: clamp(2.1rem, 1.65rem + 1.8vw, 3.25rem);
+  --text-4xl: clamp(2.65rem, 2rem + 2.8vw, 4.75rem);
+  --text-hero: clamp(3rem, 2.1rem + 4.4vw, 6.25rem);
 
   /* Spacing Scale */
-  --space-1: 0.25rem;   /* 4px */
-  --space-2: 0.5rem;    /* 8px */
-  --space-3: 0.75rem;   /* 12px */
-  --space-4: 1rem;      /* 16px */
-  --space-5: 1.25rem;   /* 20px */
-  --space-6: 1.5rem;    /* 24px */
-  --space-8: 2rem;      /* 32px */
-  --space-10: 2.5rem;   /* 40px */
-  --space-12: 3rem;     /* 48px */
-  --space-16: 4rem;     /* 64px */
-  --space-20: 5rem;     /* 80px */
-  --space-24: 6rem;     /* 96px */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
 
-  /* Border Radii */
+  /* Radii */
   --radius-xs: 4px;
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
-  --radius-xl: 20px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 26px;
   --radius-full: 9999px;
 
-  /* Shadows & Depth */
-  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.25);
-  --shadow-md: 0 4px 12px 0 rgba(0, 0, 0, 0.35);
-  --shadow-lg: 0 10px 24px 0 rgba(0, 0, 0, 0.45);
-  --shadow-glow: 0 0 24px var(--accent-glow);
+  /* Depth & Elevation */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.65);
 
-  /* Transitions */
-  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
-  --transition-normal: 250ms cubic-bezier(0.16, 1, 0.3, 1);
-  --transition-slow: 400ms cubic-bezier(0.16, 1, 0.3, 1);
+  /* Motion Curves */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 160ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 280ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 520ms cubic-bezier(0.16, 1, 0.3, 1);
 
   /* Layout Constraints */
-  --container-max: 1200px;
-  --container-reading: 680px;
+  --container-max: 1280px;
+  --container-reading: 720px;
+  --nav-height: 72px;
 
-  /* Backwards compatibility bindings */
-  --bg-primary: var(--bg-canvas);
+  /* Legacy compatibility aliases for shared UI primitives */
+  --bg-primary: var(--bg-void);
   --bg-secondary: var(--bg-surface);
-  --bg-tertiary: var(--bg-subtle);
+  --bg-tertiary: var(--bg-elevated);
   --font-heading: var(--font-display);
   --font-body: var(--font-sans);
-  --accent-purple: var(--accent);
-}
-
-/* Color Palette — Light Mode */
-:root[data-theme='light'] {
-  --bg-canvas: #f8f9fa;
-  --bg-surface: #ffffff;
-  --bg-subtle: #f0f2f5;
-  --bg-card: #ffffff;
-  --bg-card-hover: #f7f9fc;
-
-  --border-dim: #e4e7ec;
-  --border-default: #d0d5dd;
-  --border-hover: #98a2b3;
-
-  --text-primary: #0f172a;
-  --text-secondary: #475467;
-  --text-muted: #64748b;
-  --text-inverse: #ffffff;
-
-  --accent: #059669;
-  --accent-hover: #047857;
-  --accent-subtle: rgba(5, 150, 105, 0.08);
-  --accent-border: rgba(5, 150, 105, 0.24);
-  --accent-glow: rgba(5, 150, 105, 0.1);
-
-  --accent-blue: #2563eb;
-  --accent-blue-subtle: rgba(37, 99, 235, 0.08);
-
-  --shadow-sm: 0 1px 3px 0 rgba(16, 24, 40, 0.08);
-  --shadow-md: 0 4px 12px -2px rgba(16, 24, 40, 0.08);
-  --shadow-lg: 0 12px 24px -4px rgba(16, 24, 40, 0.1);
+  --accent-hover: #cbd5e1;
+  --accent-subtle: rgba(125, 211, 252, 0.1);
+  --accent-border: rgba(125, 211, 252, 0.25);
+  --accent-glow: rgba(125, 211, 252, 0.14);
+  --accent-blue: var(--accent-steel);
+  --accent-blue-subtle: var(--accent-steel-dim);
 }

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#050811"/>
+      <stop offset="0.55" stop-color="#091124"/>
+      <stop offset="1" stop-color="#060910"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 240) rotate(130) scale(540)">
+      <stop stop-color="#14B8A6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 660) rotate(30) scale(480)">
+      <stop stop-color="#4F46E5" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect width="1440" height="900" fill="url(#grid)"/>
+  <rect width="1440" height="900" fill="url(#glowTeal)"/>
+  <rect width="1440" height="900" fill="url(#glowIndigo)"/>
+
+  <!-- Header Chrome -->
+  <rect x="72" y="54" width="1296" height="68" rx="14" fill="rgba(15,23,42,0.75)" stroke="rgba(255,255,255,0.1)"/>
+  <circle cx="114" cy="88" r="14" fill="#14B8A6"/>
+  <text x="142" y="94" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">EduPulse LMS</text>
+  <rect x="1116" y="70" width="224" height="36" rx="18" fill="rgba(20,184,166,0.12)" stroke="rgba(20,184,166,0.35)"/>
+  <text x="1140" y="93" fill="#5EEAD4" font-family="monospace" font-size="13" letter-spacing="1.2">NEXT.JS 14 • SUPABASE RLS</text>
+
+  <!-- Main Architectural Panels -->
+  <rect x="72" y="154" width="540" height="674" rx="20" fill="rgba(15,23,42,0.68)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="112" y="210" fill="#5EEAD4" font-family="monospace" font-size="13" letter-spacing="2">SYSTEM ARCHITECTURE</text>
+  <text x="112" y="262" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700">Structured Learning</text>
+  <text x="112" y="308" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700">&amp; Verified Credentials</text>
+  <text x="112" y="362" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="18">Enterprise LMS architecture separating student learning</text>
+  <text x="112" y="388" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="18">workspaces from protected administrator analytics.</text>
+
+  <!-- Feature Nodes -->
+  <rect x="112" y="438" width="460" height="82" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="148" cy="479" r="14" fill="rgba(20,184,166,0.18)" stroke="#14B8A6"/>
+  <text x="180" y="473" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="17" font-weight="600">Distraction-Free Lesson Player</text>
+  <text x="180" y="497" fill="#94A3B8" font-family="monospace" font-size="13">/learn/[courseSlug] • Sequential chapters &amp; cohorts</text>
+
+  <rect x="112" y="538" width="460" height="82" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="148" cy="579" r="14" fill="rgba(79,70,229,0.22)" stroke="#818CF8"/>
+  <text x="180" y="573" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="17" font-weight="600">Server-Evaluated Assessments</text>
+  <text x="180" y="597" fill="#94A3B8" font-family="monospace" font-size="13">Zod schemas + PostgreSQL RLS role enforcement</text>
+
+  <rect x="112" y="638" width="460" height="82" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="148" cy="679" r="14" fill="rgba(20,184,166,0.18)" stroke="#14B8A6"/>
+  <text x="180" y="673" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="17" font-weight="600">Cryptographic Certificate Lookup</text>
+  <text x="180" y="697" fill="#94A3B8" font-family="monospace" font-size="13">/certificates/[code] • Verifiable hash registry</text>
+
+  <rect x="112" y="748" width="460" height="44" rx="10" fill="rgba(79,70,229,0.14)" stroke="rgba(129,140,248,0.35)"/>
+  <text x="136" y="775" fill="#C7D2FE" font-family="monospace" font-size="13">REPOSITORY: github.com/Justinocholi/edupulse-lms</text>
+
+  <!-- Right Panel: Workspace Modules -->
+  <rect x="644" y="154" width="724" height="320" rx="20" fill="rgba(15,23,42,0.68)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="684" y="204" fill="#94A3B8" font-family="monospace" font-size="13" letter-spacing="1.8">STUDENT WORKSPACE • /DASHBOARD</text>
+  <rect x="684" y="230" width="204" height="198" rx="14" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="706" y="268" fill="#5EEAD4" font-family="monospace" font-size="12">MY LEARNING</text>
+  <rect x="706" y="294" width="160" height="10" rx="5" fill="rgba(255,255,255,0.16)"/>
+  <rect x="706" y="316" width="128" height="10" rx="5" fill="rgba(20,184,166,0.55)"/>
+  <rect x="706" y="352" width="160" height="52" rx="8" fill="rgba(20,184,166,0.08)" stroke="rgba(20,184,166,0.2)"/>
+
+  <rect x="908" y="230" width="204" height="198" rx="14" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="930" y="268" fill="#A5B4FC" font-family="monospace" font-size="12">ASSESSMENTS</text>
+  <rect x="930" y="294" width="160" height="10" rx="5" fill="rgba(255,255,255,0.16)"/>
+  <rect x="930" y="316" width="112" height="10" rx="5" fill="rgba(79,70,229,0.65)"/>
+  <rect x="930" y="352" width="160" height="52" rx="8" fill="rgba(79,70,229,0.1)" stroke="rgba(129,140,248,0.2)"/>
+
+  <rect x="1132" y="230" width="196" height="198" rx="14" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="1154" y="268" fill="#F8FAFC" font-family="monospace" font-size="12">CERTIFICATES</text>
+  <circle cx="1230" cy="340" r="42" fill="rgba(20,184,166,0.12)" stroke="#14B8A6" stroke-width="2"/>
+  <path d="M1214 340 L1226 352 L1248 328" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bottom Right Panel: Admin & Curriculum Builder -->
+  <rect x="644" y="506" width="724" height="322" rx="20" fill="rgba(15,23,42,0.68)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="684" y="556" fill="#94A3B8" font-family="monospace" font-size="13" letter-spacing="1.8">ADMINISTRATION &amp; CURRICULUM BUILDER • /ADMIN</text>
+  <path d="M684 756 C760 728, 820 692, 900 662 C980 632, 1050 658, 1130 612 C1210 568, 1270 594, 1324 558" stroke="#14B8A6" stroke-width="3" fill="none"/>
+  <path d="M684 756 C760 728, 820 692, 900 662 C980 632, 1050 658, 1130 612 C1210 568, 1270 594, 1324 558 L1324 784 L684 784 Z" fill="rgba(20,184,166,0.1)"/>
+  <rect x="684" y="586" width="210" height="34" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="702" y="608" fill="#E2E8F0" font-family="monospace" font-size="12">Security Audit Trail</text>
+  <rect x="912" y="586" width="210" height="34" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="930" y="608" fill="#E2E8F0" font-family="monospace" font-size="12">Vitest Core Test Suite</text>
+</svg>
